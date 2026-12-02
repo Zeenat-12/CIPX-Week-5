@@ -1,5 +1,7 @@
 Build the Dictionary
+
 Milestone 1 
+
 Write a function build_emoji_dict() that asks the user for words and their emoji, and returns a dictionary from each word to its emoji.
 
 Start with an empty dictionary.
@@ -52,7 +54,10 @@ cat: 🐱
 
 Work on this one
 
+Milestone 3
+
 3. Translate a Sentence
+   
 Now for the fun part. Write a function translate(sentence, emoji_dict) that returns the sentence with every word that has an emoji swapped for its emoji.
 
 Start with an empty string for the result.
@@ -79,7 +84,10 @@ love: ❤️
 Enter a sentence: I love Pizza
 I ❤️ 🍕
 
+Milestone 4
+
 4. Keep Translating
+   
 One sentence is not enough. Change main so that it keeps asking for sentences and printing their translations until the user presses enter without typing anything.
 
 Here is example output:
